@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReguBot | Asisten Regulasi PBJ</title>
+    <link rel="icon" type="image/png" href="PBJ.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">
+                <img src="PBJ.png" alt="PasalID Logo" class="ui-icon">
+                <span class="logo-text">ReguBot | <span class="logo-sub">Regulasi ChatBot</span></span>
+            </div>
+            <div class="nav-links">
+                <a href="https://yonafr.github.io/" class="nav-link">Yona Friantina's Repository</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="chat-container">
+        <div id="chat-window" class="chat-window">
+            <div class="message bot-message">
+                <div class="avatar">
+                    <img src="PBJ.png" alt="AI Avatar">
+                </div>
+                <div class="message-bubble">
+                    👋 <br />Selamat datang! <br />Saya ReguBot, asisten Anda untuk pertanyaan seputar regulasi pengadaan barang/jasa. <br />Silakan ajukan pertanyaan Anda.
+                </div>
+            </div>
+        </div>
+
+        <div class="input-area">
+            <form id="chat-form" class="input-wrapper">
+                <input type="text" id="user-input" placeholder="Ketik pertanyaan Anda di sini..." autocomplete="off" aria-label="Input pertanyaan">
+                <button type="submit" id="send-btn" aria-label="Kirim pesan">
+                    <svg viewBox="0 0 24 24" width="24" height="24">
+                        <path fill="currentColor" d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path>
+                    </svg>
+                </button>
+            </form>
+            <p class="disclaimer">
+				<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"></a> <br />
+				© 2026 Yona Friantina. Some rights reserved.</p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
